@@ -24,7 +24,7 @@
 
 ### Languages
 
-<img alt="C, C++, Python, JavaScript and TypeScript" src="https://skillicons.dev/icons?i=c,cpp,py,js,ts">
+<img alt="C, C++, Python, JavaScript, TypeScript and MATLAB" src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,matlab">
 
 ### Frontend
 
@@ -77,6 +77,14 @@ Compare a resume with a job description, see which keywords are missing and expo
 | **Stack** | Python, Streamlit, Ollama, Llama 3.2 |
 | **How it works** | I check the model’s response for missing sections and require reasons for the match score. |
 | **Explore** | [Output validation](https://github.com/geekykartik/Resume-Tailor/blob/main/core.py) · [Repository](https://github.com/geekykartik/Resume-Tailor) |
+
+## 📜 Certificates & Recognition
+
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| [**CS50’s Introduction to Programming with Python**](https://certificates.cs50.io/85ef7880-9459-4536-b48c-71bf1e26bf45.pdf?size=letter)<br>CS50P · Nine problem sets and a final project | Harvard University | Nov 2026 |
+| **Season 16: Data & AI for the Airgapped Systems**<br>Exceptional Performance | GDG Cloud Kochi | Nov 2026 |
+| [**MATLAB Onramp**](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=6ac12764-ed31-4ff1-aeb3-9071ed421084&)<br>Numerical computing in MATLAB | MathWorks | Oct 2026 |
 
 ## 🏆 Google Skills Badges
 

@@ -80,11 +80,41 @@ Compare a resume with a job description, see which keywords are missing and expo
 
 ## 📜 Certificates & Recognition
 
-| Credential | Issuer | Issued |
-| --- | --- | --- |
-| [**CS50’s Introduction to Programming with Python**](https://certificates.cs50.io/85ef7880-9459-4536-b48c-71bf1e26bf45.pdf?size=letter)<br>CS50P · Nine problem sets and a final project | Harvard University | Nov 2026 |
-| **Season 16: Data & AI for the Airgapped Systems**<br>Exceptional Performance | GDG Cloud Kochi | Nov 2026 |
-| [**MATLAB Onramp**](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=6ac12764-ed31-4ff1-aeb3-9071ed421084&)<br>Numerical computing in MATLAB | MathWorks | Oct 2026 |
+<table>
+  <tr>
+    <td align="center" width="45%">
+      <a href="https://certificates.cs50.io/85ef7880-9459-4536-b48c-71bf1e26bf45.pdf?size=letter"><img src="./cs50p.png" width="380" alt="Kartik Kumar’s CS50P certificate"></a>
+    </td>
+    <td valign="middle">
+      <strong>CS50’s Introduction to Programming with Python</strong><br>
+      Harvard University · Nov 2026<br>
+      <em>Nine problem sets and a final project</em><br><br>
+      <a href="https://certificates.cs50.io/85ef7880-9459-4536-b48c-71bf1e26bf45.pdf?size=letter">View certificate (PDF) ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="45%">
+      <a href="https://github.com/geekykartik/geekykartik/blob/main/gdg-cloud-kochi-s16.webp"><img src="./gdg-cloud-kochi-s16.webp" width="380" alt="Kartik Kumar’s Code Vipassana Season 16 certificate"></a>
+    </td>
+    <td valign="middle">
+      <strong>Season 16: Data &amp; AI for the Airgapped Systems</strong><br>
+      GDG Cloud Kochi · Nov 2026<br>
+      <em>Code Vipassana · Exceptional Performance</em><br><br>
+      <a href="https://github.com/geekykartik/geekykartik/blob/main/gdg-cloud-kochi-s16.webp">View full certificate ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="45%">
+      <a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=6ac12764-ed31-4ff1-aeb3-9071ed421084&"><img src="./matlab-onramp.jpg" width="380" alt="Kartik Kumar’s MATLAB Onramp certificate"></a>
+    </td>
+    <td valign="middle">
+      <strong>MATLAB Onramp</strong><br>
+      MathWorks · Oct 2026<br>
+      <em>Numerical computing in MATLAB</em><br><br>
+      <a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=6ac12764-ed31-4ff1-aeb3-9071ed421084&">View certificate ↗</a>
+    </td>
+  </tr>
+</table>
 
 ## 🏆 Google Skills Badges
 
